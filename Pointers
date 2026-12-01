@@ -1,0 +1,21 @@
+#include <iostream>
+
+using namespace std;
+
+void modifyPointer(int* ptr){
+    *ptr = 10;  	
+    ptr = NULL; 	// Modifies the original reference of the pointer
+}
+
+int main() {
+    int a = 5;
+    int* ptr = &a;
+
+    cout << "Before: " << *ptr << endl; 
+    cout << "Pointer address: " << ptr << endl;
+
+    modifyPointer(ptr);
+    
+    cout << "After: " << *ptr << endl;     
+    cout << "Pointer address: " << ptr << endl; 
+}
