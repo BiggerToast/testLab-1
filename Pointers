@@ -3,7 +3,7 @@
 using namespace std;
 
 void modifyPointer(int* ptr){
-    *ptr = 10;  	
+    *ptr = 10;  	// give 10 the address of ptr*
     ptr = NULL; 	// Modifies the original reference of the pointer
 }
 
