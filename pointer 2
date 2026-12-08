@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+void update(int* p); // Function prototype
+
+int main() {
+    // Declare an integer variable
+    int num = 10;
+
+    // Declare a pointer that will hold the address of num
+    int* ptr = &num;
+
+    // Display the value of num before the call to the update function
+    cout << "Value of num: " << num << endl;
+    cout << "Address of num: " << &num << endl;
+    cout << "Value stored in ptr (address of num): " << ptr << endl;
+    cout << "The content of the variable that ptr points to: " << *ptr << endl;
+
+    // Calling the function update
+    update(ptr);
+
+    // Display the value of num after the call to the update function
+    cout << "\nAfter modifying through pointer:" << endl;
+    cout << "Value of num: " << num << endl;
+    cout << "Value stored in ptr (address of num): " << ptr << endl;
+    cout << "The content of the variable that ptr points to: " << *ptr << endl;
+
+    return 0;
+}
+
+// Update only the value of the variable the pointer points to, not the pointer address.
+void update(int* p) {
+    p = new int;
+    *p = 20;
+}
